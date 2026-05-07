@@ -89,6 +89,149 @@ svg {
   vertical-align: middle;
 }
 
+/* Events portal */
+.portal-nav {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+}
+
+.portal-nav a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.portal-nav .nav-login {
+  font-size: 14px;
+  color: #2563eb;
+  font-weight: 400;
+}
+
+.portal-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 32px;
+  color: #111;
+  background: #fff;
+  min-height: 100vh;
+}
+
+.portal-content h1 {
+  font-size: 32px;
+  line-height: 40px;
+  margin: 0 0 24px;
+}
+
+.event-card {
+  display: block;
+  padding: 20px 24px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.15s;
+}
+
+.event-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.event-card h2 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.event-card .meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.event-detail-meta {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 32px;
+}
+
+.empty-state {
+  color: #6b7280;
+  font-size: 16px;
+}
+
+.btn-primary {
+  display: inline-block;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.subscribed-msg {
+  color: #16a34a;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.error-msg {
+  color: #dc2626;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+/* Login form */
+.login-form {
+  max-width: 360px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+.login-form h1 {
+  font-size: 28px;
+  margin: 0 0 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-field input {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 16px;
+  outline: none;
+}
+
+.form-field input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
 .home {
   display: flex;
   flex-direction: column;

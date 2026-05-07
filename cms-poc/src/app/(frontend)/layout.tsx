@@ -2,8 +2,8 @@ import React from 'react'
 import './styles.css'
 
 export const metadata = {
-  description: 'A blank template using Payload in a Next.js app.',
-  title: 'Payload Blank Template',
+  description: 'Events Portal — powered by Payload CMS',
+  title: 'Events Portal',
 }
 
 export default async function RootLayout(props: { children: React.ReactNode }) {
@@ -12,6 +12,10 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
+        <nav className="portal-nav">
+          <a href="/events">Events Portal</a>
+          <a href="/login" className="nav-login">Login</a>
+        </nav>
         <main>{children}</main>
       </body>
     </html>
